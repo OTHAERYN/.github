@@ -1,37 +1,30 @@
 
 
-# ⟁ OTHAERYN
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:03030B,30:100D27,65:30205F,100:7257FF&height=280&section=header&text=OTHAERYN&fontSize=76&fontColor=EAE4FF&fontAlignY=38&animation=fadeIn&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN&descSize=18&descAlignY=60" width="100%" alt="OTHAERYN — Existence Beyond Its Origin" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:03030B,30:100D27,65:30205F,100:7257FF&height=260&section=header&text=OTHAERYN&fontSize=72&fontColor=EAE4FF&fontAlignY=40&animation=fadeIn&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN&descSize=17&descAlignY=63](https://capsule-render.vercel.app/api?type=waving\&color=0:03030B,30:100D27,65:30205F,100:7257FF\&height=260\&section=header\&text=OTHAERYN\&fontSize=72\&fontColor=EAE4FF\&fontAlignY=40\&animation=fadeIn\&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN\&descSize=17\&descAlignY=63)" width="100%" alt="OTHAERYN" />
-\</p>
+<h1 align="center">⟁ OTHAERYN</h1>
 
-\<p align="center">
-&#x20; \<strong>THE EXPLORER. THE CREATOR. THE THINKER.\</strong>
-\</p>
+<p align="center">
+  <strong>THE EXPLORER. THE CREATOR. THE THINKER.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<em>
-&#x20;   "A mind that explores the universe, a hand that wants to build it,
-&#x20;   and a soul that keeps searching for something beyond it."
-&#x20; \</em>
-\</p>
+<p align="center">
+  <em>"A mind that explores the universe, a hand that wants to build it, and a soul that keeps searching for something beyond it."</em>
+</p>
 
-\<p align="center">
-&#x20; \<strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; ⟁
-\</p>
+<p align="center">
+  <strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.</strong>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<em>Before the first discovery, there was curiosity.\</em>\<br/>
-&#x20; \<em>Before the first creation, there was imagination.\</em>\<br/>
-&#x20; \<em>Beyond every known horizon, another unknown awaits.\</em>
-\</p>
+<p align="center">
+  <em>Before the first discovery, there was curiosity.</em><br/>
+  <em>Before the first creation, there was imagination.</em><br/>
+  <em>Beyond every known horizon, another unknown awaits.</em>
+</p>
 
 ---
 
@@ -49,7 +42,7 @@ Between what exists and what could exist lies an endless frontier of discovery.
 
 OTHAERYN stands within that frontier.
 
-It is an independent technological and intellectual initiative dedicated to exploration, research, engineering, creation, and the continuous expansion of human understanding through ideas and technology.
+An independent technological and intellectual initiative dedicated to exploration, research, engineering, creation, and the continuous expansion of human understanding through ideas and technology.
 
 **We do not seek merely to understand what exists. We seek to discover what existence could become.**
 
@@ -87,11 +80,9 @@ To examine existence, question purpose, understand consequences, and seek connec
 
 The Thinker represents understanding beyond observation.
 
-Together, they form the perpetual cycle:
-
-\<p align="center">
-&#x20; \<strong>EXPLORE · UNDERSTAND · IMAGINE · CREATE · QUESTION · TRANSCEND\</strong>
-\</p>
+<p align="center">
+  <strong>EXPLORE · UNDERSTAND · IMAGINE · CREATE · QUESTION · TRANSCEND</strong>
+</p>
 
 ## ◈ III. THE COSMIC VISION
 
@@ -103,7 +94,7 @@ From the smallest computational process to the largest cosmic structure, there a
 
 OTHAERYN seeks to explore these systems through knowledge, scientific curiosity, technological engineering, and original creation.
 
-Our vision extends across three horizons:
+Our vision extends across three horizons.
 
 ### THE KNOWN
 
@@ -131,18 +122,18 @@ OTHAERYN is not bound to a single discipline.
 
 Its intellectual and technological horizons encompass interconnected domains.
 
-| Domain                        | Frontier                                                      |
-| ----------------------------- | ------------------------------------------------------------- |
-| Computer Science              | Computation, algorithms, complexity, and information          |
-| Software Engineering          | Systems, architecture, platforms, and infrastructure          |
-| Artificial Intelligence       | Intelligence, learning, reasoning, and autonomous systems     |
-| Simulation & Game Engineering | Digital worlds, physical systems, and interactive realities   |
-| Mathematics & Physics         | Fundamental structures, laws, and computational models        |
-| Astronomy & Cosmology         | Stars, galaxies, spacetime, and the evolution of the universe |
-| Scientific Research           | Discovery, experimentation, and theoretical exploration       |
-| Digital Security              | Trust, resilience, privacy, and secure systems                |
-| Human Knowledge               | History, geography, philosophy, and psychology                |
-| Future Technologies           | Emerging possibilities and experimental engineering           |
+| Domain | Frontier |
+|---|---|
+| Computer Science | Computation, algorithms, complexity, and information |
+| Software Engineering | Systems, architecture, platforms, and infrastructure |
+| Artificial Intelligence | Intelligence, learning, reasoning, and autonomous systems |
+| Simulation & Game Engineering | Digital worlds, physical systems, and interactive realities |
+| Mathematics & Physics | Fundamental structures, laws, and computational models |
+| Astronomy & Cosmology | Stars, galaxies, spacetime, and the evolution of the universe |
+| Scientific Research | Discovery, experimentation, and theoretical exploration |
+| Digital Security | Trust, resilience, privacy, and secure systems |
+| Human Knowledge | History, geography, philosophy, and psychology |
+| Future Technologies | Emerging possibilities and experimental engineering |
 
 These are not limits to our exploration.
 
@@ -190,8 +181,6 @@ Each initiative may develop its own identity, architecture, objectives, and tech
 
 ## ◈ VI. THE LAWS OF CREATION
 
-Every initiative under OTHAERYN should be guided by principles that remain meaningful regardless of technology, scale, or time.
-
 **01 — CURIOSITY**
 
 Never allow the boundaries of existing knowledge to become the boundaries of thought.
@@ -225,8 +214,6 @@ Create foundations that allow future ideas to grow beyond their original purpose
 Every meaningful creation follows a journey.
 
 Not every discovery begins with certainty. Not every experiment produces success. Not every question has an immediate answer.
-
-But every stage contributes to the process.
 
 ```text
        CURIOSITY
@@ -306,35 +293,39 @@ So will we.
 
 ## ◈ X. THE DECLARATION
 
-\<p align="center">   \<strong>WE EXPLORE WHAT IS UNKNOWN.\</strong>\<br/>   \<strong>WE CREATE WHAT DOES NOT EXIST.\</strong>\<br/>   \<strong>WE QUESTION WHAT IS NOT YET UNDERSTOOD.\</strong> \</p>
+<p align="center">
+  <strong>WE EXPLORE WHAT IS UNKNOWN.</strong><br/>
+  <strong>WE CREATE WHAT DOES NOT EXIST.</strong><br/>
+  <strong>WE QUESTION WHAT IS NOT YET UNDERSTOOD.</strong>
+</p>
 
-\<p align="center">   \<em>Not confined by origin. Not defined by boundaries. Not limited by the known.\</em> \</p>
+<p align="center">
+  <em>Not confined by origin. Not defined by boundaries. Not limited by the known.</em>
+</p>
 
-\<p align="center">
-&#x20; \<strong>EXISTENCE BEYOND ITS ORIGIN.\</strong>
-\</p>
+<p align="center">
+  <strong>EXISTENCE BEYOND ITS ORIGIN.</strong>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7257FF,30:30205F,70:100D27,100:03030B&height=170&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7257FF,30:30205F,70:100D27,100:03030B\&height=170\&section=footer)" width="100%" alt="The OTHAERYN Continuum" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7257FF,30:30205F,70:100D27,100:03030B&height=190&section=footer&text=BEYOND%20THE%20KNOWN&fontSize=23&fontColor=EAE4FF&fontAlignY=65" width="100%" alt="Beyond the Known — OTHAERYN" />
+</p>
 
-\<h2 align="center">OTHAERYN\</h2>
+<h2 align="center">OTHAERYN</h2>
 
-\<p align="center">
-&#x20; \<strong>THE EXPLORER. THE CREATOR. THE THINKER.\</strong>
-\</p>
+<p align="center">
+  <strong>THE EXPLORER. THE CREATOR. THE THINKER.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<em>Beyond the Known. Beyond the Origin.\</em>
-\</p>
+<p align="center">
+  <em>Beyond the Known. Beyond the Origin.</em>
+</p>
 
-\<p align="center">
-&#x20; ⟁
-\</p>
+<p align="center">⟁</p>
 
-\<p align="center">
-&#x20; \<sub>AN INDEPENDENT INITIATIVE · A CONTINUOUS PURSUIT OF POSSIBILITY\</sub>
-\</p>
+<p align="center">
+  <sub>AN INDEPENDENT INITIATIVE · A CONTINUOUS PURSUIT OF POSSIBILITY</sub>
+</p>
 
