@@ -1,18 +1,27 @@
 # ⟁ OTHAERYN
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080810,35:17152C,70:493A86,100:7257FF&height=240&section=header&text=OTHAERYN&fontSize=65&fontColor=E8E1FF&fontAlignY=40&animation=fadeIn&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN&descSize=16&descAlignY=62](https://capsule-render.vercel.app/api?type=waving\&color=0:080810,35:17152C,70:493A86,100:7257FF\&height=240\&section=header\&text=OTHAERYN\&fontSize=65\&fontColor=E8E1FF\&fontAlignY=40\&animation=fadeIn\&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN\&descSize=16\&descAlignY=62)" width="100%" alt="OTHAERYN — Existence Beyond Its Origin" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080810,35:17152C,70:493A86,100:7257FF&height=240&section=header&text=OTHAERYN&fontSize=65&fontColor=E8E1FF&fontAlignY=40&animation=fadeIn&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN&descSize=16&descAlignY=62" width="100%" alt="OTHAERYN — Existence Beyond Its Origin" />
+</p>
 
-\<p align="center">
-&#x20; \<strong>THE EXPLORER. THE CREATOR. THE THINKER.\</strong>
-\</p>
+<p align="center">
+  <strong>THE EXPLORER. THE CREATOR. THE THINKER.</strong>
+</p>
 
-\<p align="center">   \<i>     "A mind that explores the universe, a hand that wants to build it,     and a soul that keeps searching for something beyond it."   \</i> \</p>
+<p align="center">
+  <i>
+    "A mind that explores the universe, a hand that wants to build it,
+    and a soul that keeps searching for something beyond it."
+  </i>
+</p>
 
-\<p align="center">   \<strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.\</strong> \</p>
+<p align="center">
+  <strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.</strong>
+</p>
 
-\<p align="center">   ⟁ \</p>
+<p align="center">
+  ⟁
+</p>
 
 ---
 
@@ -25,7 +34,9 @@ It is founded on a simple yet expansive idea:
 **Existence does not have to remain confined to its origin.**
 
 An idea can become an invention.
+
 An invention can become a system.
+
 A system can become an entirely new possibility.
 
 OTHAERYN exists to explore that continuum.
@@ -68,11 +79,11 @@ To establish an evolving foundation where knowledge, technology, creativity, and
 
 The long-term vision extends across three dimensions:
 
-| Dimension | Aspiration                                                                 |
-| --------- | -------------------------------------------------------------------------- |
-| Knowledge | Understand the world, its systems, and the universe beyond it.             |
-| Creation  | Engineer technologies, software, simulations, and new digital experiences. |
-| Legacy    | Build meaningful creations that can evolve beyond their original purpose.  |
+| Dimension | Aspiration |
+|---|---|
+| Knowledge | Understand the world, its systems, and the universe beyond it. |
+| Creation | Engineer technologies, software, simulations, and new digital experiences. |
+| Legacy | Build meaningful creations that can evolve beyond their original purpose. |
 
 The objective is not simply to follow the future.
 
@@ -84,17 +95,17 @@ OTHAERYN is not restricted to one domain.
 
 Its areas of interest span multiple interconnected disciplines.
 
-| Domain                  | Areas of Exploration                                     |
-| ----------------------- | -------------------------------------------------------- |
-| Software Engineering    | Systems, applications, architecture, developer tools     |
+| Domain | Areas of Exploration |
+|---|---|
+| Software Engineering | Systems, applications, architecture, developer tools |
 | Artificial Intelligence | Machine learning, intelligent agents, autonomous systems |
-| Computer Science        | Algorithms, computation, distributed systems             |
-| Game Engineering        | Interactive worlds, engines, simulations                 |
-| Scientific Computing    | Mathematical models, computational research              |
-| Space & Astronomy       | Cosmology, celestial systems, exploration                |
-| Digital Infrastructure  | Automation, networking, security, platforms              |
-| Knowledge & Research    | History, geography, philosophy, psychology               |
-| Future Technologies     | Emerging technologies and experimental concepts          |
+| Computer Science | Algorithms, computation, distributed systems |
+| Game Engineering | Interactive worlds, engines, simulations |
+| Scientific Computing | Mathematical models, computational research |
+| Space & Astronomy | Cosmology, celestial systems, exploration |
+| Digital Infrastructure | Automation, networking, security, platforms |
+| Knowledge & Research | History, geography, philosophy, psychology |
+| Future Technologies | Emerging technologies and experimental concepts |
 
 These fields are not boundaries. They are starting points.
 
@@ -205,20 +216,28 @@ For now, the focus is on establishing strong foundations, developing original id
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7257FF,35:493A86,70:17152C,100:080810&height=150&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7257FF,35:493A86,70:17152C,100:080810\&height=150\&section=footer)" width="100%" alt="OTHAERYN — Beyond the Known" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7257FF,35:493A86,70:17152C,100:080810&height=150&section=footer" width="100%" alt="OTHAERYN — Beyond the Known" />
+</p>
 
-\<h2 align="center">OTHAERYN\</h2>
+<h2 align="center">OTHAERYN</h2>
 
-\<p align="center">
-&#x20; \<strong>EXISTENCE BEYOND ITS ORIGIN.\</strong>
-\</p>
+<p align="center">
+  <strong>EXISTENCE BEYOND ITS ORIGIN.</strong>
+</p>
 
-\<p align="center">   \<i>     The Explorer. The Creator. The Thinker.   \</i> \</p>
+<p align="center">
+  <i>The Explorer. The Creator. The Thinker.</i>
+</p>
 
-\<p align="center">   \<strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.\</strong> \</p>
+<p align="center">
+  <strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.</strong>
+</p>
 
-\<p align="center">   ⟁ \</p>
+<p align="center">
+  ⟁
+</p>
 
-\<p align="center">   \<sub>AN INDEPENDENT INITIATIVE · BUILT TO EXPLORE WHAT LIES BEYOND.\</sub> \</p>
+<p align="center">
+  <sub>AN INDEPENDENT INITIATIVE · BUILT TO EXPLORE WHAT LIES BEYOND.</sub>
+</p>
