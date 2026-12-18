@@ -1,32 +1,43 @@
+
+
 # ⟁ OTHAERYN
 
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:03030B,30:100D27,65:30205F,100:7257FF&height=260&section=header&text=OTHAERYN&fontSize=72&fontColor=EAE4FF&fontAlignY=40&animation=fadeIn&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN&descSize=17&descAlignY=63](https://capsule-render.vercel.app/api?type=waving\&color=0:03030B,30:100D27,65:30205F,100:7257FF\&height=260\&section=header\&text=OTHAERYN\&fontSize=72\&fontColor=EAE4FF\&fontAlignY=40\&animation=fadeIn\&desc=EXISTENCE%20BEYOND%20ITS%20ORIGIN\&descSize=17\&descAlignY=63)" width="100%" alt="OTHAERYN" />
 \</p>
 
-\<p align="center">   \<strong>THE EXPLORER. THE CREATOR. THE THINKER.\</strong> \</p>
+\<p align="center">
+&#x20; \<strong>THE EXPLORER. THE CREATOR. THE THINKER.\</strong>
+\</p>
 
-\<p align="center">   \<i>     "A mind that explores the universe, a hand that wants to build it,     and a soul that keeps searching for something beyond it."   \</i> \</p>
+\<p align="center">
+&#x20; \<em>
+&#x20;   "A mind that explores the universe, a hand that wants to build it,
+&#x20;   and a soul that keeps searching for something beyond it."
+&#x20; \</em>
+\</p>
 
-\<p align="center">   \<strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.\</strong> \</p>
+\<p align="center">
+&#x20; \<strong>BEYOND THE KNOWN. BEYOND THE ORIGIN.\</strong>
+\</p>
 
-\<p align="center">   ⟁ \</p>
+\<p align="center">
+&#x20; ⟁
+\</p>
 
 ---
 
 \<p align="center">
-&#x20; \<i>Before the first discovery, there was curiosity.\</i>
-&#x20; \<br/>
-&#x20; \<i>Before the first creation, there was imagination.\</i>
-&#x20; \<br/>
-&#x20; \<i>Beyond every known horizon, another unknown awaits.\</i>
+&#x20; \<em>Before the first discovery, there was curiosity.\</em>\<br/>
+&#x20; \<em>Before the first creation, there was imagination.\</em>\<br/>
+&#x20; \<em>Beyond every known horizon, another unknown awaits.\</em>
 \</p>
 
 ---
 
 ## ◈ I. THE EXISTENCE
 
-**OTHAERYN** — Existence Beyond Its Origin.
+**OTHAERYN — Existence Beyond Its Origin.**
 
 Not a destination. Not a limitation. Not a definition confined to a single domain.
 
@@ -295,17 +306,9 @@ So will we.
 
 ## ◈ X. THE DECLARATION
 
-\<p align="center">
-&#x20; \<strong>WE EXPLORE WHAT IS UNKNOWN.\</strong>
-&#x20; \<br/>
-&#x20; \<strong>WE CREATE WHAT DOES NOT EXIST.\</strong>
-&#x20; \<br/>
-&#x20; \<strong>WE QUESTION WHAT IS NOT YET UNDERSTOOD.\</strong>
-\</p>
+\<p align="center">   \<strong>WE EXPLORE WHAT IS UNKNOWN.\</strong>\<br/>   \<strong>WE CREATE WHAT DOES NOT EXIST.\</strong>\<br/>   \<strong>WE QUESTION WHAT IS NOT YET UNDERSTOOD.\</strong> \</p>
 
-\<p align="center">
-&#x20; \<i>Not confined by origin. Not defined by boundaries. Not limited by the known.\</i>
-\</p>
+\<p align="center">   \<em>Not confined by origin. Not defined by boundaries. Not limited by the known.\</em> \</p>
 
 \<p align="center">
 &#x20; \<strong>EXISTENCE BEYOND ITS ORIGIN.\</strong>
@@ -323,8 +326,15 @@ So will we.
 &#x20; \<strong>THE EXPLORER. THE CREATOR. THE THINKER.\</strong>
 \</p>
 
-\<p align="center">   \<i>Beyond the Known. Beyond the Origin.\</i> \</p>
+\<p align="center">
+&#x20; \<em>Beyond the Known. Beyond the Origin.\</em>
+\</p>
 
-\<p align="center">   ⟁ \</p>
+\<p align="center">
+&#x20; ⟁
+\</p>
 
-\<p align="center">   \<sub>AN INDEPENDENT INITIATIVE · A CONTINUOUS PURSUIT OF POSSIBILITY\</sub> \</p>
+\<p align="center">
+&#x20; \<sub>AN INDEPENDENT INITIATIVE · A CONTINUOUS PURSUIT OF POSSIBILITY\</sub>
+\</p>
+
